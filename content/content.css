@@ -1,0 +1,51 @@
+#te-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  background: transparent;
+  pointer-events: auto;
+  /* eyedropper cursor, hotspot at the tip (bottom-left) */
+  cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 24 24'><path d='M17.67 3c-.26 0-.51.1-.71.29l-3.12 3.12-1.93-1.91-1.41 1.41 1.42 1.42L3 16.25V21h4.75l8.92-8.92 1.42 1.42 1.41-1.41-1.92-1.92 3.12-3.12c.4-.4.4-1.03.01-1.42l-2.34-2.34c-.2-.19-.45-.29-.7-.29z' fill='%236761ad' stroke='%2315141c' stroke-width='1.1' stroke-linejoin='round'/></svg>")
+      3 25,
+    crosshair;
+}
+
+#te-highlight {
+  position: fixed;
+  z-index: 2147483646;
+  pointer-events: none;
+  background: rgba(103, 97, 173, 0.26);
+  outline: 2px solid rgba(123, 117, 194, 0.95);
+  box-shadow: 0 0 0 9999px rgba(12, 11, 18, 0.3);
+  transition: all 45ms linear;
+}
+
+#te-hud {
+  position: fixed;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2147483647;
+  pointer-events: none;
+  font: 12px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #dbd9e6;
+  background: #211f2e;
+  border: 1px solid #363248;
+  border-radius: 8px;
+  padding: 8px 12px;
+  max-width: 80vw;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.5);
+}
+
+#te-hud b { color: #7b75c2; font-weight: 600; }
+#te-hud code { font-family: ui-monospace, monospace; color: #918da8; }
+#te-hud kbd {
+  background: #363248;
+  border-radius: 3px;
+  padding: 1px 5px;
+  font-family: inherit;
+  color: #dbd9e6;
+}

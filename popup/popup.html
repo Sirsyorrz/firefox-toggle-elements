@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <div class="site">
+        <span class="site-label">Hiding on</span>
+        <span class="site-host" id="host">—</span>
+      </div>
+
+      <button
+        id="toggle"
+        class="switch"
+        role="switch"
+        aria-checked="true"
+        title="Toggle all hidden elements"
+      >
+        <span class="knob"></span>
+      </button>
+    </header>
+
+    <div class="actions">
+      <button id="pick" class="action primary">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M17.67 3c-.26 0-.51.1-.71.29l-3.12 3.12-1.93-1.91-1.41 1.41 1.42 1.42L3 16.25V21h4.75l8.92-8.92 1.42 1.42 1.41-1.41-1.92-1.92 3.12-3.12c.4-.4.4-1.03.01-1.42l-2.34-2.34c-.2-.19-.45-.29-.7-.29zM6.92 19 5 17.08l8.06-8.06 1.92 1.92L6.92 19z"
+            fill="currentColor"
+          />
+        </svg>
+        <span>Pick element</span>
+      </button>
+
+      <button id="clear" class="action danger" title="Delete all rules for this site">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M4 6.5h16M9.5 6.5V4h5v2.5M6.5 6.5 7.6 20h8.8l1.1-13.5M10.5 10v6.5M13.5 10v6.5"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </button>
+    </div>
+
+    <div class="list-head">
+      <span id="count">No elements hidden</span>
+    </div>
+
+    <ul id="list"></ul>
+
+    <div id="hint" class="hint">
+      Click <b>Pick element</b>, then click anything on the page.
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
