@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Toggle Elements",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Pick any element with the eyedropper to hide it, then bring everything back with one switch.",
   "permissions": ["storage"],
   "browser_action": {
